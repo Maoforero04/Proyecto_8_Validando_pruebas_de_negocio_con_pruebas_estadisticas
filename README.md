@@ -22,7 +22,7 @@ landing_experiment.csv — 40,000 registros de usuarios expuestos a la página A
 - converted -	Binaria (0/1)	- Indica si el usuario realizó una conversión.
 - gasto -	Numérica (float)	- Monto gastado por el usuario (0 si no convirtió).
 
-### 🧭 Etapas del análisis
+### 🔍 Etapas del análisis
 1. Carga y validación de datos — revisión de nulos, tipos de dato, balance de grupos (A/B), consistencia de categorías y valores atípicos.
 2. Comparación de gasto promedio (A vs. B) — prueba t (Welch/varianzas iguales, según corresponda) sobre usuarios convertidos, con verificación previa del supuesto de homogeneidad de varianzas.
 3. Comparación de tasa de conversión (A vs. B) — prueba z de dos proporciones.
