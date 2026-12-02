@@ -1,5 +1,4 @@
-# Proyecto-8-Validando-pruebas-de-negocio-con-pruebas-estadisticas
-A/B Test: Landing Page Experiment 🧪
+# Experimento A/B en página de inicio - Marketing Digital 🧪
 
 🎯 Objetivo del proyecto
 
