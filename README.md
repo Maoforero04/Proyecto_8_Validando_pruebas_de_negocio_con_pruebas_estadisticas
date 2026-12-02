@@ -1,7 +1,6 @@
-# Experimento A/B en página de inicio - Marketing Digital 🧪
+## Experimento A/B en página de inicio - Marketing Digital 🧪
 
-🎯 Objetivo del proyecto
-
+### 🎯 Objetivo del proyecto
 Evaluar un experimento A/B realizado sobre una página de inicio (landing page), comparando dos versiones (A y B), con el fin de determinar cuál genera mayor conversión y mayor valor económico para el negocio, y así apoyar una decisión de negocio basada en datos.
 
 El análisis busca responder preguntas clave como:
@@ -10,8 +9,7 @@ El análisis busca responder preguntas clave como:
 - ¿Existen diferencias en la efectividad de los distintos canales de tráfico?
 - ¿El tipo de usuario (nuevo vs. recurrente) influye en la conversión?
 
-📊 Dataset utilizado
-
+### 📊 Dataset utilizado
 landing_experiment.csv — 40,000 registros de usuarios expuestos a la página A o B durante un periodo de 28 días (enero 2026).
 - Columna	- Tipo de dato	- Descripción
 - user_id -	Categórica (UUID) -	Identificador único del usuario
@@ -24,7 +22,7 @@ landing_experiment.csv — 40,000 registros de usuarios expuestos a la página A
 - converted -	Binaria (0/1)	- Indica si el usuario realizó una conversión.
 - gasto -	Numérica (float)	- Monto gastado por el usuario (0 si no convirtió).
 
-🧭 Etapas del análisis
+### 🧭 Etapas del análisis
 1. Carga y validación de datos — revisión de nulos, tipos de dato, balance de grupos (A/B), consistencia de categorías y valores atípicos.
 2. Comparación de gasto promedio (A vs. B) — prueba t (Welch/varianzas iguales, según corresponda) sobre usuarios convertidos, con verificación previa del supuesto de homogeneidad de varianzas.
 3. Comparación de tasa de conversión (A vs. B) — prueba z de dos proporciones.
@@ -33,7 +31,7 @@ landing_experiment.csv — 40,000 registros de usuarios expuestos a la página A
 6. Visualización de resultados — gráficos de barras agrupadas (volumen absoluto) y apiladas (proporciones) para traffic_source y user_type.
 7. Insight ejecutivo — conclusiones y recomendaciones de negocio accionables, basadas en los resultados de todas las pruebas anteriores.
 
-▶️ Cómo ejecutar el notebook
+### ▶️ Cómo ejecutar el notebook
 - Descarga o clona este repositorio.
 - Abre el notebook (.ipynb) en Google Colab:
 - Ve a colab.research.google.com
